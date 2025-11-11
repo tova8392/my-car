@@ -1,0 +1,40 @@
+/* admin.css */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+.admin-dashboard {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 80px); /* גובה מלא פחות גובה ה-navbar */
+    margin-top: 80px; /* תן מרווח עליון של 80 פיקסלים עבור ה-navbar */
+    text-align: center;
+}
+
+.admin-dashboard h1 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.admin-dashboard button {
+    width: 250px; 
+    height: 45px;
+    margin: 5px; 
+    padding: 10px;
+    font-size: 1em;
+    cursor: pointer;
+    background-color: #e0e0e0; 
+    color: #333; 
+    border: 2px solid #b0b0b0;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.admin-dashboard button:hover {
+    background-color: #2fdf84; 
+    color: white; 
+    border-color: #1e7e34; }

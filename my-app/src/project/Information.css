@@ -1,0 +1,72 @@
+.vid-img {
+    background-color: #f0fdf6;
+    position: absolute;
+    top: 90px;
+    left: 0;
+    width: 100vw;
+    height: auto;
+    max-height: 700px;
+}
+
+.image2 {
+    background-color: #2fde83;
+    width: 100%;
+    height: 610px;
+    position: relative;
+    top: 750px;
+    z-index: -1;
+}
+
+.text {
+    color: white;
+    font-size: 50px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.sub-text {
+    color: black;
+    font-size: 18px;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+.vid-medium {
+    width: 80%;
+    height: auto;
+    max-height: 400px;
+    margin: 300px auto 300px;
+    display: block;
+}
+
+.image1 {
+    width: 80%;
+    height: auto;
+    margin: -155px auto 20px;
+    display: block;
+}
+
+body {
+    background-color: #f8fefb;
+}
+
+.image-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-right: 60px;
+    margin-left: 60px;
+}
+
+.day {
+    width: vw;
+    height: 80vh;
+    object-fit: cover;
+    overflow: hidden;
+    position: fixed;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+}

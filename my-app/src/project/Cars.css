@@ -1,0 +1,219 @@
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+/* תוכן המודאל */
+
+.modal-content {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+    position: relative;
+    display: grid;
+    grid-template-areas: "img info";
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: auto;
+    width: 80vw; 
+    max-width: 1000px; 
+    max-height: 90vh; 
+    padding: 30px; 
+}
+
+
+/* קונטיינר התמונה במודאל */
+.modal-image {
+    max-height: 400px; 
+}
+
+.modal-details {
+    grid-area: info;
+    display: flex;
+    flex-direction: column;
+    text-align: right; 
+    padding: 10px;
+    margin-bottom: 0;
+    gap: 10px; 
+}
+
+.modal-details h2 {
+    margin-bottom: 15px; 
+}
+
+.modal-details p {
+    margin: 0; 
+}
+
+
+/* כפתור סגירה */
+.close-button {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: black;
+    background-color: transparent;
+    border: none;
+}
+
+.close-button:hover {
+    color: rgb(255, 102, 0);
+}
+
+/* כפתור הזמנה */
+.booking-button {
+    width: 100%;
+    height: 45px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    text-align: center;
+    line-height: 40px; 
+    position: absolute;
+    bottom: 10px; 
+    left: 0;
+}
+
+.booking-button:hover {
+    background-color: rgb(255, 102, 0);
+}
+
+/* קונטיינר רכבים */
+.cars-container {
+    border-radius: 10px;
+    display: grid;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 10vw;
+    direction: rtl;
+}
+
+/* קונטיינר פרטי רכב בכרטיס רכב */
+.model {
+    float: left;
+    margin-bottom: 20%;
+    margin-top: -210px;
+    margin-left: 250px;
+    text-align: right;
+    font-size: 20px;
+   
+}
+
+
+
+.card-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* עיצוב שדה החיפוש */
+.search-input {
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #4CAF50; 
+    border-radius: 10px; 
+    background-color: #f9f9f9; 
+    transition: border-color 0.3s;
+    width: 200px;
+    margin-right: 20px;
+}
+
+.search-input:hover {
+    border-color: #45a049; 
+}
+
+/* קונטיינר חיפוש */
+.search-container {
+    margin-bottom: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* כפתור חיפוש */
+.search-button {
+    background-color: #2fdf84  ; 
+    border: 3px solid #2fdf84;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 10px; 
+    margin-left: 1100px; 
+    display: flex; 
+    align-items: center;
+}
+
+.search-button:hover {
+    background-color: #45a049;
+}
+
+.search-button svg {
+    width: 20px; 
+    height: 20px; 
+}
+
+/* כרטיס רכב */
+.card {
+    object-fit: contain;
+    width: 600px;
+    height: 300px;
+    margin: 10px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+    position: relative;
+    }
+
+.card:hover {
+    transform: scale(1.02);
+}
+
+/* תמונה בכרטיס רכב */
+.image {
+    width: 50vh;
+    height: 50vh; 
+    margin-left: 30rem;
+    flex: 0 0 12rem;
+}
+
+.card .side-image {
+    position: absolute; 
+    top: 10px;
+    left: 100px; 
+    width: 150px; 
+    height: 100%; 
+    object-fit: contain; 
+    border-radius: 5px; 
+    z-index: 1; 
+}
+
+/* כפתור פרטים נוספים בכרטיס רכב */
+#n1 {
+    width: 100%;
+    height: 3vw;
+    position: absolute;
+    bottom: 10px;
+    left: 0;
+    border-radius: 0;
+    z-index: 1;
+    text-align: center;
+    color: white;
+}
+
+#n1:hover {
+    background-color: aquamarine;
+}

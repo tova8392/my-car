@@ -1,0 +1,11 @@
+.day {
+    width: vw; 
+    height: 80vh; 
+    object-fit: cover; 
+    overflow: hidden; 
+    position: fixed; 
+    top: 60%; 
+    left: 50%; 
+    transform: translate(-50%, -50%); 
+    z-index: -1; 
+}
